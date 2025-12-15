@@ -1,0 +1,355 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background: #f4f7fb;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* DARK MODE */
+body.dark-mode {
+  background: #121212;
+  color: #eaeaea;
+}
+
+/* ================= HEADER (SUPPORTS site-header) ================= */
+.site-header,
+.header {
+  background: #ffffff;
+  padding: 20px 40px;
+}
+
+body.dark-mode .site-header,
+body.dark-mode .header {
+  background: #1e1e1e;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title-text {
+  text-align: center;
+}
+
+.title-text h1 {
+  font-size: 1.8rem;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* NAV */
+.header nav a,
+.nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: #eef4ff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+body.dark-mode .hero {
+  background: #181818;
+}
+
+.hero-content {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+  text-align: center;
+}
+
+.hero-text h2 {
+  font-size: 2.3rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.hero-image img {
+  max-width: 360px;
+  width: 100%;
+}
+
+/* ================= HERO CARDS ================= */
+.hero-cards {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.hero-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .hero-card {
+  background: #1f1f1f;
+}
+
+/* ================= HEALTH TIP ================= */
+.health-tip {
+  margin-top: 40px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ================= FEATURES ================= */
+.features-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.feature-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .feature-card {
+  background: #1f1f1f;
+}
+
+/* INPUTS */
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* BUTTONS */
+button {
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+  color: white;
+}
+
+/* ================= INTRO SCREEN ================= */
+#intro-screen {
+  position: fixed;
+  inset: 0;
+  background: #f8f6f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+body.dark-mode #intro-screen {
+  background: #121212;
+}
+
+#intro-screen.hide {
+  display: none;
+}
+
+.intro-content {
+  text-align: center;
+}
+
+.intro-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+/* BACK TO TOP */
+#homeBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+  padding: 10px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+  }
+}
+/* EMERGENCY FEATURE */
+.feature.emergency {
+  border: 2px solid #ef4444;
+}
+
+.feature.emergency h2 {
+  color: #dc2626;
+}
+
+button.danger {
+  background: #ef4444;
+}
+
+button.danger:hover {
+  background: #dc2626;
+}
+
+/* DARK MODE EMERGENCY */
+body.dark-mode .feature.emergency {
+  border-color: #f87171;
+}
+
+body.dark-mode .feature.emergency h2 {
+  color: #f87171;
+}
+
+/* INFO SECTION */
+.info-section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.info-section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.info-section h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.info-section p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.info-section ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.info-section li {
+  margin: 10px 0;
+}
+
+/* DARK MODE SUPPORT */
+body.dark-mode .info-section {
+  color: #eaeaea;
+}
+
+
+/* HERO SECTION */
+.hero {
+  padding: 80px 20px;
+  background: #eef4ff;
+  text-align: center;
+}
+
+body.dark-mode .hero {
+  background: #0f172a;
+}
+
+/* HERO CONTENT */
+.hero-content {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+/* HERO IMAGE */
+.hero-image img {
+  max-width: 420px;
+  width: 100%;
+}
+
+/* HERO CARDS */
+.hero-cards {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+body.dark-mode .hero-card {
+  background: #1f2937;
+}
+
+/* HEALTH TIP */
+.health-tip {
+  margin-top: 40px;
+  font-weight: bold;
+}

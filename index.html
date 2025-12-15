@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CareChronicle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO SCREEN -->
+<div id="intro-screen">
+  <div class="intro-content">
+    <img src="logo.jpg" class="intro-logo">
+    <h1>CareChronicle</h1>
+    <p>Sync your Health. Strengthen your Life.</p>
+    <button id="enter-btn">Click to Enter</button>
+  </div>
+</div>
+
+<header class="header">
+  <h1>CareChronicle</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#features">Features</a>
+    <a href="#footer">Contact</a>
+  </nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h2>Your Health, One Step at a Time 💙</h2>
+        <p>
+          CareChronicle helps you stay on track with your health by organizing medications,
+          monitoring symptoms, and providing AI-powered insights.
+        </p>
+      </div>
+
+      <section class="hero">
+
+
+    </div>
+
+    <!-- PUT HERO IMAGE HERE -->
+    <div class="hero-image">
+      <img src="back.jpg" alt="Health illustration">
+    </div>
+  </div>
+
+  <!-- PUT HERO CARDS HERE -->
+  <div class="hero-cards">
+    <div class="hero-card">
+      <h3>🧠 Smart Health Insights</h3>
+      <p>Track symptoms and mood to detect patterns.</p>
+    </div>
+    <div class="hero-card">
+      <h3>💊 Never Miss a Dose</h3>
+      <p>Set personalized medication reminders.</p>
+    </div>
+    <div class="hero-card">
+      <h3>👨‍👩‍👧 Caregiver Support</h3>
+      <p>Share health data with trusted caregivers.</p>
+    </div>
+  </div>
+
+  <div class="health-tip">
+    🌱 <strong>Daily Health Tip:</strong> Drink water regularly and maintain good sleep.
+  </div>
+
+</section>
+
+
+    <!-- HERO SECTION -->
+<section class="hero">
+  
+</section>
+
+<!-- INFO SECTION (PUT IT HERE) -->
+<section class="info-section">
+  <h2>Welcome to CareChronicle!</h2>
+  <p>
+    CareChronicle is your companion in maintaining a healthier lifestyle. Our goal is to make health
+    management simple, organized, and supportive.
+  </p>
+
+  <h3>Why Use CareChronicle?</h3>
+  <ul>
+    <li><strong>Stay Organized:</strong> Never miss medications or logs.</li>
+    <li><strong>Understand Patterns:</strong> Identify trends in mood and symptoms.</li>
+    <li><strong>Caregiver Support:</strong> Share data securely.</li>
+    <li><strong>Take Control:</strong> Make informed health decisions.</li>
+  </ul>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+
+</section>
+
+
+<main id="features" class="features-container">
+
+  <div class="feature-card">
+    <h2>💊 Medication Reminder</h2>
+    <form id="medForm">
+      <input id="medName" placeholder="Medication Name" required>
+      <input id="medTime" type="time" required>
+      <button>Set Reminder</button>
+    </form>
+    <p id="medOutput"></p>
+  </div>
+
+  <div class="feature-card">
+    <h2>📝 Daily Health Logs</h2>
+    <form id="logForm">
+      <input id="mood" placeholder="Mood">
+      <input id="symptoms" placeholder="Symptoms">
+      <button>Save Log</button>
+    </form>
+    <ul id="logList"></ul>
+  </div>
+
+  <div class="feature-card">
+    <h2>🤖 AI Symptom Insights</h2>
+    <button onclick="analyzeSymptoms()">Analyze Symptoms</button>
+    <p id="aiOutput"></p>
+    <small>⚠ Not a medical diagnosis.</small>
+  </div>
+
+  <div class="feature-card">
+    <h2>📊 Progress Tracking</h2>
+    <button onclick="showTrends()">View Weekly Summary</button>
+    <p id="trendOutput"></p>
+  </div>
+
+  <div class="feature-card">
+    <h2>🚨 Emergency Alerts</h2>
+    <button onclick="alertEmergency()">Contact Emergency</button>
+  </div>
+
+  <div class="feature-card">
+    <h2>🎨 Customization</h2>
+    <button onclick="toggleTheme()">Toggle Light / Dark Mode</button>
+  </div>
+
+</main>
+
+<footer id="footer">
+  © 2025 CareChronicle | Informatics Project
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
